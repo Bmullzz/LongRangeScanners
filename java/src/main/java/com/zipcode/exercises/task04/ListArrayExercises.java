@@ -23,8 +23,11 @@ public class ListArrayExercises {
      * @return Array containing integers from 1 to n
      */
     public int[] createNumberArray(int n) {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        int[] arr = new int[n];
+        for (int i = 1; i <= n; i++) {
+            arr[i - 1] = i;
+        }
+        return arr;
     }
 
     /**

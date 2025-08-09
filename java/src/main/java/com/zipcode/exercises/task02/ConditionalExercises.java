@@ -18,7 +18,10 @@ public class ConditionalExercises {
      */
     public String checkPositive(int number) {
         // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        if (number > 0) {
+            return "positive";
+        }
+        return "not positive";
     }
 
     /**
@@ -28,8 +31,10 @@ public class ConditionalExercises {
      * @return "even" or "odd"
      */
     public String checkEvenOdd(int number) {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        if (number % 2 == 0) {
+            return "even";
+        }
+        return "odd";
     }
 
     /**
@@ -39,8 +44,14 @@ public class ConditionalExercises {
      * @return letter grade as String
      */
     public String getLetterGrade(int score) {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        if (score >= 90 && score <= 100) {
+            return "A";
+        }  else if (score >= 80 && score <= 89) {
+            return "B";
+        } else if (score >= 70 && score <= 79) {
+            return "C";
+        }
+        return "F";
     }
 
     /**
@@ -51,8 +62,17 @@ public class ConditionalExercises {
      * @return category as String
      */
     public String categorizeNumber(int number) {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        if (number % 2 == 0) {
+            if (number > 100) {
+                return "large positive";
+            } else if (number > 0 && number <= 100) {
+                return "small positive";
+            } else if (number < 0) {
+                return "negative";
+            }
+        }
+
+        return "zero";
     }
 
     /**
@@ -63,8 +83,24 @@ public class ConditionalExercises {
      * @return day name or "Invalid day"
      */
     public String getDayName(int dayNumber) {
-        // TODO: Implement this method using traditional switch statement
-        throw new UnsupportedOperationException("Method not implemented yet");
+        switch (dayNumber) {
+            case 1:
+                return "Monday";
+            case 2:
+                return "Tuesday";
+            case 3:
+                return "Wednesday";
+            case 4:
+                return "Thursday";
+            case 5:
+                return "Friday";
+            case 6:
+                return "Saturday";
+            case 7:
+                return "Sunday";
+            default:
+                return "Invalid day";
+        }
     }
 
     /**
@@ -75,8 +111,34 @@ public class ConditionalExercises {
      * @return number of days in the month, or -1 for invalid month
      */
     public int getDaysInMonth(int month) {
-        // TODO: Implement this method using switch expression
-        throw new UnsupportedOperationException("Method not implemented yet");
+        switch (month) {
+            case 1:
+                return 31;
+            case 2:
+                return 28;
+            case 3:
+                return 31;
+            case 4:
+                return 30;
+            case 5:
+                return 31;
+            case 6:
+                return 30;
+            case 7:
+                return 31;
+            case 8:
+                return 31;
+            case 9:
+                return 30;
+            case 10:
+                return 31;
+            case 11:
+                return 30;
+            case 12:
+                return 31;
+            default:
+                return -1;
+        }
     }
 
     /**
@@ -88,7 +150,7 @@ public class ConditionalExercises {
     public int getAbsoluteValue(int number) {
         // TODO: Implement this method using ternary operator
         // return (condition) ? value_if_true : value_if_false;
-        throw new UnsupportedOperationException("Method not implemented yet");
+        return Math.abs(number);
     }
 
     /**
@@ -100,8 +162,10 @@ public class ConditionalExercises {
      * @return true if can vote, false otherwise
      */
     public boolean canVote(int age, boolean isCitizen) {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        if (isCitizen == true && age >= 18) {
+            return true;
+        }
+        return false;
     }
 
     /**
@@ -114,7 +178,13 @@ public class ConditionalExercises {
     public String getGreeting(String name) {
         // TODO: Implement this method
         // Be careful with null checks and empty string checks
-        throw new UnsupportedOperationException("Method not implemented yet");
+        if (name == null) {
+            return "Hello, Guest!";
+        }
+        else if (name.equals("")) {
+            return "Hello, Guest!";
+        }
+        return "Hello, " + name + "!";
     }
 
     /**
@@ -129,6 +199,10 @@ public class ConditionalExercises {
     public boolean isValidTriangle(double a, double b, double c) {
         // TODO: Implement this method
         // Check: a + b > c AND a + c > b AND b + c > a
-        throw new UnsupportedOperationException("Method not implemented yet");
+
+        if ((a + b > c) && (a + c > b) && (b + c > a)) {
+            return true;
+        }
+        return false;
     }
 }

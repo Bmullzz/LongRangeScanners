@@ -15,8 +15,8 @@ public class VariableExercises {
      * @return the integer value 42
      */
     public int initializeInteger() {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        int number = 42;
+        return number;
     }
 
     /**
@@ -24,8 +24,8 @@ public class VariableExercises {
      * @return the double value 3.14159
      */
     public double initializeDouble() {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        double number = 3.14159;
+        return number;
     }
 
     /**
@@ -33,8 +33,8 @@ public class VariableExercises {
      * @return the boolean value true
      */
     public boolean initializeBoolean() {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        boolean bool = true;
+        return bool;
     }
 
     /**
@@ -42,8 +42,8 @@ public class VariableExercises {
      * @return the char value 'A'
      */
     public char initializeChar() {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        char character = 'A';
+        return character;
     }
 
     /**
@@ -51,8 +51,8 @@ public class VariableExercises {
      * @return the String value "Hello, World!"
      */
     public String initializeString() {
-        // TODO: Implement this method
-        throw new UnsupportedOperationException("Method not implemented yet");
+        String string = "Hello, World!";
+        return string;
     }
 
     /**
@@ -62,11 +62,10 @@ public class VariableExercises {
      */
     public int variableReassignment() {
         // TODO: Implement this method
-        // int value = 10;
-        // value = value + 5;  // or value += 5;
-        // value = value * 2;  // or value *= 2;
-        // return value;
-        throw new UnsupportedOperationException("Method not implemented yet");
+         int value = 10;
+         value = value + 5;  // or value += 5;
+         value = value * 2;  // or value *= 2;
+         return value;
     }
 
     /**
@@ -76,9 +75,8 @@ public class VariableExercises {
      */
     public int workWithConstants() {
         // TODO: Implement this method
-        // final int CONSTANT_VALUE = 100;
-        // return CONSTANT_VALUE;
-        throw new UnsupportedOperationException("Method not implemented yet");
+         final int CONSTANT_VALUE = 100;
+         return CONSTANT_VALUE;
     }
 
     /**
@@ -88,8 +86,7 @@ public class VariableExercises {
      */
     public int typeCasting() {
         // TODO: Implement this method
-        // double originalValue = 9.99;
-        // return (int) originalValue;
-        throw new UnsupportedOperationException("Method not implemented yet");
+         double originalValue = 9.99;
+         return (int) originalValue;
     }
 }
